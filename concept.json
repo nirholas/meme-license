@@ -2,7 +2,7 @@
   "slug": "meme-license",
   "name": "Meme License",
   "kind": "token",
-  "description": "Attach concise remix permissions and provenance to viral onchain media.",
+  "description": "Static browser tool that wraps key: value lines in a SHA-256 hashed JSON envelope under a token2022 object with a fixed four-step atomicPlan list and a 4,096-byte Solana v1 meter. It has no license logic and creates no mint.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

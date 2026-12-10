@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Attach concise remix permissions and provenance to viral onchain media.
+Wrap `key: value` lines in a hashed JSON envelope (a `token2022` object plus a constant four-step `atomicPlan` list) and show how it sizes against the 4,096-byte Solana transaction v1 limit. It has no license logic and creates no mint.
 
 ## User flow
 

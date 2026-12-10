@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "meme-license"
-abstract: "Attach concise remix permissions and provenance to viral onchain media."
+abstract: "Static browser tool that wraps key: value lines in a SHA-256 hashed JSON envelope under a token2022 object with a fixed four-step atomicPlan list and a 4,096-byte Solana v1 meter. It has no license logic and creates no mint."
 repository-code: "https://github.com/nirholas/meme-license"
-url: "https://three.ws"
+url: "https://nirholas.github.io/meme-license/"
 authors:
   - name: three.ws
     website: "https://three.ws"
